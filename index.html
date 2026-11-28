@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TickTax — Freelance Time Tracker &amp; Tax Prep</title>
+<meta name="description" content="TickTax helps freelancers track time, invoice clients, and organize tax-ready business records. All data stays on your device.">
+<style>
+  :root { --brand:#0D9488; --text:#1a1d21; --muted:#5b636d; --border:#e4e7eb; --bg:#f7f8f9; --card:#ffffff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.65; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  .logo { display:flex; align-items:center; gap:12px; margin-bottom:32px; }
+  .logo-mark { width:44px; height:44px; border-radius:12px; background:var(--brand); color:#fff; display:flex; align-items:center; justify-content:center; font-size:24px; font-weight:700; }
+  .logo-name { font-size:22px; font-weight:700; }
+  .tagline { font-size:28px; font-weight:700; line-height:1.3; margin-bottom:12px; }
+  .sub { color:var(--muted); font-size:17px; margin-bottom:32px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:32px; }
+  @media (max-width:560px) { .grid { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; }
+  .card h3 { font-size:16px; margin-bottom:6px; }
+  .card p { color:var(--muted); font-size:14px; }
+  .links { display:flex; gap:24px; margin-bottom:40px; flex-wrap:wrap; }
+  .links a { color:var(--brand); text-decoration:none; font-weight:600; }
+  .privacy-note { background:#f0faf8; border:1px solid #b8e2dc; border-radius:8px; padding:14px 16px; font-size:14px; }
+  footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">
+    <span class="logo-mark">T</span>
+    <span class="logo-name">TickTax</span>
+  </div>
+
+  <p class="tagline">Freelance time tracking, invoicing &amp; tax prep — with your data staying yours.</p>
+  <p class="sub">TickTax is a mobile app for freelancers and independent contractors: track billable hours, invoice clients, capture expenses, and stay tax-ready all year.</p>
+
+  <div class="links">
+    <a href="./support.html">Support</a>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Service</a>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Time tracking</h3>
+      <p>Start/stop timer with pause handling, cross-midnight entry splitting, and manual entries.</p>
+    </div>
+    <div class="card">
+      <h3>Invoicing</h3>
+      <p>Turn tracked hours into invoices with line items, payment tracking, and PDF receipts.</p>
+    </div>
+    <div class="card">
+      <h3>Expense tracking</h3>
+      <p>Categorize expenses with IRS mileage rates, home-office deduction, and receipt OCR.</p>
+    </div>
+    <div class="card">
+      <h3>Tax-ready records</h3>
+      <p>Quarterly estimates, Schedule C reference, 1099 checklist — all for reference, not tax advice.</p>
+    </div>
+  </div>
+
+  <div class="privacy-note">
+    <strong>Privacy-first design:</strong> all business records are stored locally with AES-256 encryption. Cloud backups are end-to-end encrypted. We never see your financial data.
+  </div>
+
+  <footer>© 2026 TickTax</footer>
+</div>
+</body>
+</html>
