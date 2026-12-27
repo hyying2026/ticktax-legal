@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TickTax — Support</title>
 <style>
-  :root { --brand:#0D9488; --text:#1a1d21; --muted:#5b636d; --border:#e4e7eb; --bg:#f7f8f9; --card:#ffffff; }
+  :root { --brand:#086F66; --text:#1a1d21; --muted:#5b636d; --border:#e4e7eb; --bg:#f7f8f9; --card:#ffffff; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.65; }
   .wrap { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
@@ -23,6 +23,17 @@
   .field { background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:14px 16px; font-weight:600; word-break:break-all; }
   footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); color:var(--muted); font-size:14px; }
   footer a { margin-right:16px; }
+  .wrap { overflow-wrap:anywhere; }
+  a:focus-visible { outline:3px solid #1459a6; outline-offset:4px; }
+  :target { scroll-margin-top:18px; background:#e7f6f2; }
+  @media(max-width:520px) {
+    .wrap { padding:24px 14px 48px; }
+    .card { padding:16px; }
+    h1 { font-size:25px; }
+    footer a { display:inline-block; padding:8px 0; }
+    table { table-layout:fixed; }
+    th,td { padding:8px 4px; hyphens:auto; }
+  }
 </style>
 </head>
 <body>
@@ -33,29 +44,32 @@
   </a>
 
   <h1>Support</h1>
-  <p class="sub">Questions, feedback, or trouble with the app? We're here to help.</p>
+  <p class="sub">Last updated: December 27, 2026</p>
 
   <div class="card">
     <h2>Email us</h2>
-    <p>The fastest way to reach us. We aim to respond within 1-2 business days.</p>
-    <div class="field">hyy_2026@outlook.com</div>
+    <p>Include your app version, iOS version and steps to reproduce the issue. Never send passwords, recovery codes, tax IDs or financial records.</p>
+    <div class="field"><a href="mailto:hyy_2026@outlook.com">hyy_2026@outlook.com</a></div>
   </div>
 
   <div class="card">
     <h2>Common questions</h2>
     <p><strong>How do I restore my Pro subscription?</strong><br>
-    Go to <em>Account → Subscription → Restore Purchases</em>. Your purchase is tied to your Apple ID, so signing in with the same Apple ID will restore it.</p>
+    Sign in to the original TickTax account. Restoring under another TickTax account may transfer access. Use the Apple Account that purchased the subscription in the App Store. Open the Pro or subscription screen from Account and tap <em>Restore Purchases</em>.</p>
     <p><strong>How do I cancel my subscription?</strong><br>
-    Subscriptions are managed by Apple. Open <em>iPhone Settings → Apple ID → Subscriptions → TickTax</em>, or use the link on the Subscription page in the app.</p>
+    Open <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a> and choose TickTax. Deleting the app or your TickTax account does not cancel your subscription.</p>
+    <p><a href="./terms.html#auto-renewal">Review subscription and renewal terms</a></p>
+    <p><strong>How do I turn off crash reporting?</strong><br>
+    Go to Account → Privacy &amp; Compliance, turn off Crash Diagnostics and restart TickTax. This control is separate from performance monitoring.</p>
     <p><strong>Where is my data stored?</strong><br>
-    All your data stays on your device in encrypted storage. Optional cloud backups are end-to-end encrypted — only you can read them.</p>
+    Business records are stored locally by default. Enabling cloud backup, exporting or sharing can create copies outside your device. Keep your recovery code private.</p>
     <p><strong>Is TickTax a tax filing service?</strong><br>
     No. TickTax is a record-keeping tool. It helps you organize income, expenses, and estimates, but it does not provide tax, legal, or accounting advice. Consult a qualified tax professional for filing.</p>
   </div>
 
   <div class="card">
     <h2>Data &amp; privacy requests</h2>
-    <p>To request a copy of your data, delete your account data, or ask privacy questions, email us with the subject line "Privacy Request". Account deletion is also available directly in the app: <em>Account → Data &amp; Privacy → Delete Account</em>.</p>
+    <p>Open <em>Account → Export My Data</em> for a copy of your records. Signed-in users can open <em>Account → Delete Account</em> to start deletion. Guests can choose <em>Account → Clear Local Data</em>. Review cloud backups and exported copies separately. For help, email us with the subject “Privacy Request”.</p>
   </div>
 
   <footer>

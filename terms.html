@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TickTax — Terms of Service</title>
 <style>
-  :root { --brand:#0D9488; --text:#1a1d21; --muted:#5b636d; --border:#e4e7eb; --bg:#f7f8f9; --card:#ffffff; }
+  :root { --brand:#086F66; --text:#1a1d21; --muted:#5b636d; --border:#e4e7eb; --bg:#f7f8f9; --card:#ffffff; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.7; }
   .wrap { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
@@ -15,6 +15,7 @@
   h1 { font-size:28px; margin:32px 0 4px; }
   .updated { color:var(--muted); margin-bottom:32px; font-size:14px; }
   h2 { font-size:20px; margin:36px 0 12px; }
+  h3 { font-size:16px; margin:20px 0 8px; }
   p, li { color:var(--text); margin-bottom:12px; }
   ul, ol { padding-left:22px; margin-bottom:12px; }
   .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:28px; }
@@ -22,6 +23,17 @@
   a { color:var(--brand); }
   footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); color:var(--muted); font-size:14px; }
   footer a { margin-right:16px; }
+  .wrap { overflow-wrap:anywhere; }
+  a:focus-visible { outline:3px solid #1459a6; outline-offset:4px; }
+  :target { scroll-margin-top:18px; background:#e7f6f2; }
+  @media(max-width:520px) {
+    .wrap { padding:24px 14px 48px; }
+    .card { padding:16px; }
+    h1 { font-size:25px; }
+    footer a { display:inline-block; padding:8px 0; }
+    table { table-layout:fixed; }
+    th,td { padding:8px 4px; hyphens:auto; }
+  }
 </style>
 </head>
 <body>
@@ -32,7 +44,7 @@
   </a>
 
   <h1>Terms of Service</h1>
-  <p class="updated">Last updated: October 2, 2026</p>
+  <p class="updated">Last updated: December 27, 2026</p>
 
   <div class="card">
     <p>Welcome to TickTax. By downloading, accessing, or using the TickTax mobile application (the "App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree, do not use the App.</p>
@@ -43,28 +55,54 @@
 
     <h2>2. Accounts</h2>
     <ul>
-      <li>You may use the App in <strong>Guest mode</strong> without creating an account. Guest data is stored only on your device.</li>
-      <li>Optionally, you can sign in with Apple or Google to enable cloud backup and cross-device subscription sync.</li>
+      <li>You may use the App in <strong>Guest mode</strong> without creating an account. Guest work records are stored on your device by default. You can export or share copies.</li>
+      <li>On iOS, sign in with Apple to access purchases and optional cloud backup.</li>
       <li>You are responsible for maintaining the security of your sign-in credentials and for all activity under your account.</li>
     </ul>
 
     <h2>3. Your Data</h2>
     <ul>
       <li>Your business records are stored locally on your device in encrypted storage.</li>
-      <li>Cloud backups, if enabled by you, are end-to-end encrypted with a recovery code <strong>known only to you</strong>. If you lose the recovery code, your backup cannot be restored.</li>
+      <li>If you enable cloud backup, TickTax encrypts backups on your device before uploading them. Store the recovery code separately. Losing the code may prevent you from restoring a backup.</li>
       <li>You are solely responsible for maintaining backups of your data. We cannot recover data from your device.</li>
-      <li>You may export your data at any time (Account → Data &amp; Privacy → Export My Data) and delete all data at any time (Account → Data &amp; Privacy → Delete Account).</li>
+      <li>In Account, choose Export My Data to export records. Signed-in users can initiate account deletion using Delete Account. Guests can clear local data.</li>
     </ul>
 
-    <h2>4. Subscriptions and Payments</h2>
+    <h2 id="auto-renewal">4. Subscriptions, Free Trial and Auto-Renewal</h2>
+
+    <h3>4.1 Plans and prices</h3>
     <ul>
-      <li>The App offers a free tier and an optional "TickTax Pro" subscription (monthly or annual auto-renewing) and a one-time lifetime purchase, each sold through Apple's App Store.</li>
-      <li>Prices are displayed in the App and may vary by region. Payment is charged to your Apple ID account at confirmation of purchase.</li>
-      <li>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period. Your Apple ID account is charged for renewal within 24 hours prior to the end of the current period.</li>
-      <li>You can manage or cancel your subscription anytime in your App Store account settings or via <a href="https://apps.apple.com/account/subscriptions" rel="noopener">App Store subscriptions</a>.</li>
-      <li>Refunds are handled by Apple under the App Store's refund policy; we do not have the ability to issue refunds directly.</li>
-      <li>Free-tier usage limits (projects, invoices, expenses per month) are shown in the App and may change between releases.</li>
+      <li>The App offers a free tier and an optional "TickTax Pro" subscription, sold as a <strong>monthly, quarterly (3-month) or annual</strong> auto-renewing subscription through Apple's App Store.</li>
+      <li>Review the price, currency, billing period and applicable taxes in the App Store before confirming.</li>
+      <li>The amount actually charged is the price displayed by the App Store at the moment of purchase. If a displayed price and the App Store price ever differ, the App Store price prevails.</li>
     </ul>
+
+    <h3>4.2 Free trial</h3>
+    <ul>
+      <li>Eligibility and duration for any introductory trial are displayed before you confirm your subscription.</li>
+      <li>A free trial converts automatically into the paid subscription you selected, at the price shown at the time the trial starts, unless you cancel <strong>at least 24 hours before the trial ends</strong>.</li>
+      <li>Trial eligibility is determined by the App Store for the subscription group.</li>
+    </ul>
+
+    <h3>4.3 Auto-renewal</h3>
+    <ul>
+      <li>Payment is charged to your Apple Account at confirmation or at the end of an applicable free trial.</li>
+      <li>Your subscription automatically renews for the same billing period at the applicable renewal price unless you cancel at least 24 hours before the end of the current period.</li>
+      <li>Your Apple Account is charged for renewal within 24 hours prior to the end of the current period.</li>
+    </ul>
+
+    <h3>4.4 Managing and cancelling</h3>
+    <ul>
+      <li>You can manage or cancel your subscription at any time in your App Store account settings, or via <a href="https://apps.apple.com/account/subscriptions" rel="noopener">App Store subscriptions</a>.</li>
+      <li>Cancellation stops future renewals. The subscription stays active, and Pro features remain available, until the end of the period you have already paid for.</li>
+      <li>Deleting the App or deleting your TickTax data does not cancel a subscription. Cancellation must be done through the App Store.</li>
+    </ul>
+
+    <p>To restore access, sign in to the original TickTax account and use the Apple Account used for the purchase. Open the Pro screen and select <strong>Restore Purchases</strong>. Restoring under a different TickTax account may transfer access.</p>
+    <h3>4.5 Refunds and free features</h3>
+    <p>Apple handles refund requests under its App Store refund policy. TickTax cannot issue refunds directly.</p>
+    <p>The free plan limits active projects, clients, time entries per month and invoices per project. Limits may change between releases.</p>
+    <p>See the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard End User License Agreement</a> for the App Store license terms.</p>
 
     <h2>5. Acceptable Use</h2>
     <p>You agree not to:</p>

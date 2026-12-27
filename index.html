@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TickTax — Freelance Time Tracker &amp; Tax Prep</title>
-<meta name="description" content="TickTax helps freelancers track time, invoice clients, and organize tax-ready business records. All data stays on your device.">
+<meta name="description" content="TickTax helps freelancers track time, invoice clients, and organize tax-ready business records.">
 <style>
-  :root { --brand:#0D9488; --text:#1a1d21; --muted:#5b636d; --border:#e4e7eb; --bg:#f7f8f9; --card:#ffffff; }
+  :root { --brand:#086F66; --text:#1a1d21; --muted:#5b636d; --border:#e4e7eb; --bg:#f7f8f9; --card:#ffffff; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.65; }
   .wrap { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
@@ -24,6 +24,17 @@
   .links a { color:var(--brand); text-decoration:none; font-weight:600; }
   .privacy-note { background:#f0faf8; border:1px solid #b8e2dc; border-radius:8px; padding:14px 16px; font-size:14px; }
   footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--border); color:var(--muted); font-size:14px; }
+  .wrap { overflow-wrap:anywhere; }
+  a:focus-visible { outline:3px solid #1459a6; outline-offset:4px; }
+  :target { scroll-margin-top:18px; background:#e7f6f2; }
+  @media(max-width:520px) {
+    .wrap { padding:24px 14px 48px; }
+    .card { padding:16px; }
+    h1 { font-size:25px; }
+    footer a { display:inline-block; padding:8px 0; }
+    table { table-layout:fixed; }
+    th,td { padding:8px 4px; hyphens:auto; }
+  }
 </style>
 </head>
 <body>
@@ -33,8 +44,8 @@
     <span class="logo-name">TickTax</span>
   </div>
 
-  <p class="tagline">Freelance time tracking, invoicing &amp; tax prep — with your data staying yours.</p>
-  <p class="sub">TickTax is a mobile app for freelancers and independent contractors: track billable hours, invoice clients, capture expenses, and stay tax-ready all year.</p>
+  <h1 class="tagline">Track time, send invoices and get ready for tax season.</h1>
+  <p class="sub">TickTax helps freelancers and independent contractors organize billable hours, payments and expenses. It does not file tax returns.</p>
 
   <div class="links">
     <a href="./support.html">Support</a>
@@ -62,7 +73,7 @@
   </div>
 
   <div class="privacy-note">
-    <strong>Privacy-first design:</strong> all business records are stored locally with AES-256 encryption. Cloud backups are end-to-end encrypted. We never see your financial data.
+    TickTax stores work records on your device by default. Backups, exports and sharing can create copies elsewhere. Read the <a href="./privacy.html">Privacy Policy</a> for details.
   </div>
 
   <footer>© 2026 TickTax</footer>
